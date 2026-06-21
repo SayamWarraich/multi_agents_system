@@ -34,8 +34,8 @@ Make sure you have **Python 3.10 or higher** and **Git** installed on your syste
 
 ### 1. Clone the Repository
 Open your terminal (Git Bash is highly recommended) and run:
-```bash
-2. Set Up a Virtual Environment
+
+### 2. Set Up a Virtual Environment
 Isolate your dependencies by initializing and activating a virtual environment:
 
 On Windows:
@@ -45,18 +45,18 @@ Bash
     source .venv/Scripts/activate
     ```
 *   **On macOS/Linux:**
-```bash
+bash
     python3 -m venv .venv
     source .venv/bin/activate
-    ```
+
 
 When active, your terminal prompt will display `(.venv)`.
 
 ### 3. Install Package Dependencies
 Install all required frameworks, libraries, and sub-packages in one go:
-```bash
+bash
 pip install -r requirements.txt
-4. Configure Environmental Variables
+## 4. Configure Environmental Variables
 Create a file named .env in the root directory of your project folder and add your respective secure API tokens:
 
 Code snippet
@@ -64,7 +64,7 @@ GROQ_API_KEY=your_actual_groq_api_key_here
 TAVILY_API_KEY=your_actual_tavily_api_key_here
 ⚠️ Security Note: The .env file is explicitly included in our .gitignore and will never be pushed to your public cloud GitHub profile.
 
-5. Launch the Application
+### 5. Launch the Application
 Start the Streamlit interface application locally:
 
 Bash
@@ -79,4 +79,3 @@ Plaintext
 ├── app.py          # Builds and styles the Streamlit UI dashboard interface
 ├── requirements.txt# Contains exact pinned package ecosystem dependencies
 └── .gitignore      # Keeps local environments and secure system files isolatedgit clone [https://github.com/SayamWarraich/multi_agents_system.git](https://github.com/SayamWarraich/multi_agents_system.git)
-cd multi_agents_system
